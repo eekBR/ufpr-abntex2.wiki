@@ -4,18 +4,30 @@
 % ---
 
 \titulo{Modelo de\\ trabalho acadêmico com \abnTeX}
+
 \autor{Bruna Stewart}
+
 \local{Curitiba}
+
 \data{2016} %Apenas ano 4 dígitos
 
+
 % Orientador ou Orientadora
+
 \orientador{Prof Emílio Eiji Kavamura, MSc}
+
 \orientadora{}%Prof\textordfeminine Grace Kelly, DSc}
+
 % Coorientador ou Coorientadora
+
 \coorientador{}%Prof Morgan Freeman, DSc}
+
 \coorientadora{Prof\textordfeminine Audrey Hepburn, DEng}
+
 % Segundo Coorientador ou Segunda Coorientadora
+
 \scoorientador{Prof Jack Nicholson, DEng}
+
 \scoorientadora{}%Prof\textordfeminine Ingrid Bergman, DEng}
 
 \instituicao{%
