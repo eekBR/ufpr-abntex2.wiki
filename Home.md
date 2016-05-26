@@ -16,4 +16,7 @@ O uso da classe é exemplificado a partir do uso de alguns arquivos. Estes arqui
 
 A utilização desta forma de uso torna mais didático e prático a utilização do estilo. 
 
-Quaisquer dúvidas no uso ou comentários: eek.edu@outlook.com
+Quaisquer dúvidas no uso ou comentários: emilio.kavamura@ufpr.br
+
+
+----
