@@ -1,6 +1,6 @@
 #Introdução
 
-Esta página foi feita para mostrar como utilizar o pacote UFPR.sty, que é um estilo que adapta a forma canônica de trabalhos acadêmicos utilizando a classe abntex2.cls.
+Esta página foi feita para mostrar como utilizar o pacote UFPR.sty, que é um estilo que adapta a forma canônica de trabalhos acadêmicos utilizando a classe abntex2.cls, com as correções para a ABNT 6023/2018.
 
 O uso da classe é exemplificado a partir do uso de alguns arquivos. Estes arquivos são definidos de acordo com o seu uso na formatação do texto do trabalho acadêmico.
 
