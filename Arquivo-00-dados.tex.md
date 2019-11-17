@@ -61,53 +61,46 @@ Escolha o tipo de trabalho:
 *  {\terApendice}{Nao}
 *  {\terIndiceR}{Nao}
 
-%% Dados do trabalho:
+## Dados do trabalho:
 \titulo{Modelo de trabalho acadêmico com \abnTeX}
 \autor{Erika Angela}
 \local{Curitiba}
 \data{2017} %Apenas ano 4 dígitos
 
 
-% Orientador ou Orientadora
-\orientador{}
-% Prof Emílio Eiji Kavamura, MSc}
+## Orientadora ou Orientador
+\orientador{} % Prof Emílio Eiji Kavamura, MSc}
 \orientadora{Prof\textordfeminine~Grace Kelly, DSc}
-% Pode haver apenas uma orientadora ou um orientador
-% Se houver os dois prevalece o feminino.
-% Em termos de coorientação, podem haver até quatro neste modelo
-% Sendo 2 mulhere e 2 homens.
-% Coorientador ou Coorientadora
+
+Pode haver apenas uma orientadora ou um orientador
+Se houver os dois prevalece o feminino.
+Em termos de coorientação, podem haver até quatro neste modelo
+Sendo 2 mulhere e 2 homens.
+
+### Coorientador ou Coorientadora
 \coorientador{} %Prof Morgan Freeman, DSc}
 \coorientadora{Prof\textordfeminine~Audrey Hepburn, DEng}
 
-% Segundo Coorientador ou Segunda Coorientadora
-\scoorientador{}
-% Prof Jack Nicholson, DEng}
-\scoorientadora{}
-% Prof\textordfeminine~Ingrid Bergman, DEng}
+### Segundo Coorientador ou Segunda Coorientadora
+\scoorientador{}% Prof Jack Nicholson, DEng}
+\scoorientadora{}% Prof\textordfeminine~Ingrid Bergman, DEng}
 
 ## Arquivo(s) de referências bibliográficas
 \addbibresource{referencias.bib}
 
 ## Informações sobre a Instituição, Setor, Curso/Programa
+\instituicao{Universidade Federal do Paraná}
 
-\instituicao{%
-Universidade Federal do Paraná}
-
-\def \ImprimirSetor{}%
-%Setor de Tecnologia}
+\def \ImprimirSetor{}%Setor de Tecnologia}
 
 \def \ImprimirProgramaPos{}%Programa de Pós Graduação em Engenharia de Construção Civil}
 
-\def \ImprimirCurso{}%
-%Curso de Engenharia Civil}
+\def \ImprimirCurso{}%Curso de Engenharia Civil}
 
 ### Preambulo
-
 \preambulo{
 Trabalho apresentado como requisito parcial para a obtenção do título de Mestre em Ciências pelo Programa de Pós Graduação em Engenharia de Construção Civil do  Setor de Tecnologia  da Universidade Federal do Paraná}
 %do grau de Bacharel em Expressão Gráfica no curso de Expressão Gráfica, Setor de Exatas da Universidade Federal do Paraná}
-
 
 ### Curso
 \newcommand{\imprimirCurso}{}
@@ -126,38 +119,35 @@ Trabalho apresentado como requisito parcial para a obtenção do título de Mest
 Elemento opcional da \cites[4.2.1.2]{NBR14724:2011}. Exemplo:
 
 \vspace{\onelineskip}
-
-FERRIGNO, C. R. A. \textbf{Tratamento de neoplasias ósseas apendiculares com
-reimplantação de enxerto ósseo autólogo autoclavado associado ao plasma
-rico em plaquetas}: estudo crítico na cirurgia de preservação de membro em
-cães. 2011. 128 f. Tese (Livre-Docência) - Faculdade de Medicina Veterinária e
-Zootecnia, Universidade de São Paulo, São Paulo, 2011.
+  FERRIGNO, C. R. A. \textbf{Tratamento de neoplasias ósseas apendiculares com reimplantação de enxerto ósseo autólogo autoclavado associado ao plasma rico em plaquetas}: estudo crítico na cirurgia de preservação de membro em cães. 2011. 128 f. Tese (Livre-Docência) - Faculdade de Medicina Veterinária e Zootecnia, Universidade de São Paulo, São Paulo, 2011.
 
 \begin{table}[htb]
-\center
-\footnotesize
-\begin{tabular}{|p{1.4cm}|p{1cm}|p{3cm}|p{3cm}|}
-  \hline
-   \textbf{Folha} & \textbf{Linha}  & \textbf{Onde se lê}  & \textbf{Leia-se}  \\
+  \center
+  \footnotesize
+  \begin{tabular}{|p{1.4cm}|p{1cm}|p{3cm}|p{3cm}|}
+    \hline
+    \textbf{Folha} & \textbf{Linha}  & \textbf{Onde se lê}  & \textbf{Leia-se}  \\
     \hline
     1 & 10 & auto-conclavo & autoconclavo\\
-   \hline
-\end{tabular}
+    \hline
+  \end{tabular}
 \end{table}}
 
-% Comandos de dados - Data da apresentação
+### Comandos de dados - Data da apresentação
+
 \providecommand{\imprimirdataapresentacaoRotulo}{}
 \providecommand{\imprimirdataapresentacao}{}
 \newcommand{\dataapresentacao}[2][\dataapresentacaoname]{\renewcommand{\dataapresentacao}{#2}}
 
-% Comandos de dados - Nome do Curso
+### Comandos de dados - Nome do Curso
+
 \providecommand{\imprimirnomedocursoRotulo}{}
 \providecommand{\imprimirnomedocurso}{}
 \newcommand{\nomedocurso}[2][\nomedocursoname]
   {\renewcommand{\imprimirnomedocursoRotulo}{#1}
 \renewcommand{\imprimirnomedocurso}{#2}}
 
- ### Assinaturas de aprovação
+### Assinaturas de aprovação
 \newcommand{\AssinaAprovacao}{
 
 \assinatura{%\textbf
@@ -232,6 +222,7 @@ latex. abntex. text editoration.
 }
 
 ### Agradecimentos
+
 \newcommand{\AgradecimentosTexto}{%\color{blue}
 Os agradecimentos principais são direcionados à Gerald Weber, Miguel Frasson, Leslie H. Watter, Bruno Parente Lima, Flávio de  Vasconcellos Corrêa, Otavio Real Salvador, Renato Machnievscz\footnote{Os nomes dos integrantes do primeiro
 projeto abn\TeX\ foram extraídos de \url{http://codigolivre.org.br/projects/abntex/}} e todos aqueles que contribuíram para que a produção de trabalhos acadêmicos conforme as normas ABNT com \LaTeX\ fosse possível.
@@ -247,6 +238,7 @@ projeto abn\TeX\ foram extraídos de \url{http://codigolivre.org.br/projects/abn
 
 ### Dedicatória
 \newcommand{\DedicatoriaTexto}{%\color{blue}
-\textit{ Este trabalho é dedicado às crianças adultas que,\\
+\textit{ 
+   Este trabalho é dedicado às crianças adultas que,\\
    quando pequenas, sonharam em se tornar cientistas.}
 	}
