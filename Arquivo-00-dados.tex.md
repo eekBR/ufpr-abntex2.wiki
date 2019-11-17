@@ -1,35 +1,34 @@
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% Arquivo para entrada de dados para a parte pré textual
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% 
-% Basta digitar as informações indicidas, no formato 
-% apresentado.
-%
-%%%%%%%
-% Os dados solicitados são, na ordem:
-%
-% tipo do trabalho
-% componentes do trabalho 
-% título do trabalho
-% nome do autor
-% local 
-% data (ano com 4 dígitos)
-% orientador(a)
-% coorientador(a)(as)(es)
-% arquivo com dados bibliográficos
-% instituição
-% setor
-% programa de pós gradução
-% curso
-% preambulo
-% data defesa
-% CDU
-% errata
-% assinaturas - termo de aprovação
-% resumos & palavras chave
-% agradecimentos
-% dedicatoria
-% epígrafe
+
+#  Arquivo para entrada de dados para a parte pré textual
+
+ 
+Basta digitar as informações indicidas, no formato apresentado.
+
+
+Os dados solicitados são, na ordem:
+
+1. tipo do trabalho
+1. componentes do trabalho 
+1. título do trabalho
+1. nome do autor
+1. local 
+1. data (ano com 4 dígitos)
+1. orientador(a)
+1. coorientador(a)(as)(es)
+1. arquivo com dados bibliográficos
+1. instituição
+1. setor
+1. programa de pós gradução
+1. curso
+1. preambulo
+1. data defesa
+1. CDU
+1. errata
+1. assinaturas - termo de aprovação
+1. resumos & palavras chave
+1. agradecimentos
+1. dedicatoria
+1. epígrafe
 
 
 % Informações de dados para CAPA e FOLHA DE ROSTO
