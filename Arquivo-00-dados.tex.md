@@ -31,62 +31,66 @@ Os dados solicitados são, na ordem:
 1. epígrafe
 
 
-% Informações de dados para CAPA e FOLHA DE ROSTO
-%----------------------------------------------------------------------------- 
+##  Informações de dados para CAPA e FOLHA DE ROSTO
+
+Escolha o tipo de trabalho:
+
 \tipotrabalho{Trabalho Acadêmico}
-%    {Relatório Técnico}
-%    {Dissertação}
-%    {Tese}
-%    {Monografia}
+ *    {Trabalho Acadêmico}
+ *    {Relatório Técnico}
+ *    {Dissertação}
+ *    {Tese}
+ *    {Monografia}
 
-% Marcar Sim para as partes que irão compor o documento pdf
-%----------------------------------------------------------------------------- 
- \providecommand{\terCapa}{Sim}
- \providecommand{\terFolhaRosto}{Sim}
- \providecommand{\terTermoAprovacao}{Sim}
- \providecommand{\terDedicatoria}{Nao}
- \providecommand{\terFichaCatalografica}{Nao}
- \providecommand{\terEpigrafe}{Nao}
- \providecommand{\terAgradecimentos}{Nao}
- \providecommand{\terErrata}{Nao}
- \providecommand{\terListaFiguras}{Sim}
- \providecommand{\terListaTabelas}{Sim}
- \providecommand{\terSiglasAbrev}{Nao}
- \providecommand{\terResumos}{Nao}
- \providecommand{\terSumario}{Sim}
- \providecommand{\terAnexo}{Nao}
- \providecommand{\terApendice}{Nao}
- \providecommand{\terIndiceR}{Nao}
-%----------------------------------------------------------------------------- 
+# Marcar Sim para as partes que irão compor o documento pdf
 
+ * {\terCapa}{Sim}
+*  {\terFolhaRosto}{Sim}
+*  {\terTermoAprovacao}{Sim}
+*  {\terDedicatoria}{Nao}
+*  {\terFichaCatalografica}{Nao}
+*  {\terEpigrafe}{Nao}
+*  {\terAgradecimentos}{Nao}
+*  {\terErrata}{Nao}
+*  {\terListaFiguras}{Sim}
+*  {\terListaTabelas}{Sim}
+*  {\terSiglasAbrev}{Nao}
+*  {\terResumos}{Nao}
+*  {\terSumario}{Sim}
+*  {\terAnexo}{Nao}
+*  {\terApendice}{Nao}
+*  {\terIndiceR}{Nao}
+
+%% Dados do trabalho:
 \titulo{Modelo de trabalho acadêmico com \abnTeX}
 \autor{Erika Angela}
 \local{Curitiba}
 \data{2017} %Apenas ano 4 dígitos
 
+
 % Orientador ou Orientadora
 \orientador{}
-%Prof Emílio Eiji Kavamura, MSc}
-\orientadora{
-Prof\textordfeminine~Grace Kelly, DSc}
+% Prof Emílio Eiji Kavamura, MSc}
+\orientadora{Prof\textordfeminine~Grace Kelly, DSc}
 % Pode haver apenas uma orientadora ou um orientador
 % Se houver os dois prevalece o feminino.
-
 % Em termos de coorientação, podem haver até quatro neste modelo
 % Sendo 2 mulhere e 2 homens.
 % Coorientador ou Coorientadora
-\coorientador{}%Prof Morgan Freeman, DSc}
+\coorientador{} %Prof Morgan Freeman, DSc}
 \coorientadora{Prof\textordfeminine~Audrey Hepburn, DEng}
 
 % Segundo Coorientador ou Segunda Coorientadora
 \scoorientador{}
-%Prof Jack Nicholson, DEng}
+% Prof Jack Nicholson, DEng}
 \scoorientadora{}
-%Prof\textordfeminine~Ingrid Bergman, DEng}
+% Prof\textordfeminine~Ingrid Bergman, DEng}
 
-% ----------------------------------------------------------
+## Arquivo(s) de referências bibliográficas
 \addbibresource{referencias.bib}
-% ----------------------------------------------------------
+
+## Informações sobre a Instituição, Setor, Curso/Programa
+
 \instituicao{%
 Universidade Federal do Paraná}
 
@@ -97,6 +101,8 @@ Universidade Federal do Paraná}
 
 \def \ImprimirCurso{}%
 %Curso de Engenharia Civil}
+
+### Preambulo
 
 \preambulo{
 Trabalho apresentado como requisito parcial para a obtenção do título de Mestre em Ciências pelo Programa de Pós Graduação em Engenharia de Construção Civil do  Setor de Tecnologia  da Universidade Federal do Paraná}
@@ -113,7 +119,7 @@ Trabalho apresentado como requisito parcial para a obtenção do título de Mest
 \newcommand{\imprimircdu}{
 02:141:005.7}
 
-% ----------------------------------------------------------
+### Errata
 \newcommand{\imprimirerrata}{
 Elemento opcional da \cites[4.2.1.2]{NBR14724:2011}. Exemplo:
 
@@ -149,8 +155,7 @@ Zootecnia, Universidade de São Paulo, São Paulo, 2011.
   {\renewcommand{\imprimirnomedocursoRotulo}{#1}
 \renewcommand{\imprimirnomedocurso}{#2}}
 
-
-% ----------------------------------------------------------
+ ### Assinaturas de aprovação
 \newcommand{\AssinaAprovacao}{
 
 \assinatura{%\textbf
@@ -171,12 +176,12 @@ Zootecnia, Universidade de São Paulo, São Paulo, 2011.
   \end{center}
   }
   
-% ----------------------------------------------------------
+### Errata
 %\newcommand{\Errata}{%\color{blue}
 %Elemento opcional da \textcite[4.2.1.2]{NBR14724:2011}. Exemplo:
 %}
 
-% ----------------------------------------------------------
+### Epígrafe
 \newcommand{\EpigrafeTexto}{%\color{blue}
 \textit{``Não vos amoldeis às estruturas deste mundo, \\
 		mas transformai-vos pela renovação da mente, \\
@@ -185,7 +190,7 @@ Zootecnia, Universidade de São Paulo, São Paulo, 2011.
 		(Bíblia Sagrada, Romanos 12, 2)}
 }
 
-% ----------------------------------------------------------
+### Resumo
 \newcommand{\ResumoTexto}{%\color{blue}
 Segundo a \textcite[3.1-3.2]{abntex2modelo}, o resumo deve ressaltar o  objetivo, o método, os resultados e as conclusões do documento. A ordem e a extensão destes itens dependem do tipo de resumo (informativo ou indicativo) e do tratamento que cada item recebe no documento original. O resumo deve ser precedido da referência do documento, com exceção do resumo inserido no próprio documento. (\ldots) As palavras-chave devem figurar logo abaixo do  resumo, antecedidas da expressão Palavras-chave:, separadas entre si por ponto e finalizadas também por ponto.
 }
@@ -193,38 +198,38 @@ Segundo a \textcite[3.1-3.2]{abntex2modelo}, o resumo deve ressaltar o  objetivo
 \newcommand{\PalavraschaveTexto}{%\color{blue}
 latex. abntex. editoração de texto.}
 
-% ----------------------------------------------------------
+### Abstract
 \newcommand{\AbstractTexto}{%\color{blue}
 This is the english abstract.
 }
-% ---
+ 
 \newcommand{\KeywordsTexto}{%\color{blue}
 latex. abntex. text editoration.
 }
 
-% ----------------------------------------------------------
+### Resume
 \newcommand{\Resume}
 {%\color{blue}
 %Il s'agit d'un résumé en français.
 } 
-% ---
+ 
 \newcommand{\Motscles}
 {%\color{blue}
  %latex. abntex. publication de textes.
 }
 
-% ----------------------------------------------------------
+### Resumen
 \newcommand{\Resumen}
 {%\color{blue}
 %Este es el resumen en español.
 }
-% ---
+ 
 \newcommand{\Palabrasclave}
 {%\color{blue}
 %latex. abntex. publicación de textos.
 }
 
-% ----------------------------------------------------------
+### Agradecimentos
 \newcommand{\AgradecimentosTexto}{%\color{blue}
 Os agradecimentos principais são direcionados à Gerald Weber, Miguel Frasson, Leslie H. Watter, Bruno Parente Lima, Flávio de  Vasconcellos Corrêa, Otavio Real Salvador, Renato Machnievscz\footnote{Os nomes dos integrantes do primeiro
 projeto abn\TeX\ foram extraídos de \url{http://codigolivre.org.br/projects/abntex/}} e todos aqueles que contribuíram para que a produção de trabalhos acadêmicos conforme as normas ABNT com \LaTeX\ fosse possível.
@@ -238,9 +243,8 @@ Os agradecimentos principais são direcionados à Gerald Weber, Miguel Frasson, 
 projeto abn\TeX\ foram extraídos de \url{http://codigolivre.org.br/projects/abntex/}} e todos aqueles que contribuíram para que a produção de trabalhos acadêmicos conforme as normas ABNT com \LaTeX\ fosse possível.
 }
 
-% ----------------------------------------------------------
+### Dedicatória
 \newcommand{\DedicatoriaTexto}{%\color{blue}
 \textit{ Este trabalho é dedicado às crianças adultas que,\\
    quando pequenas, sonharam em se tornar cientistas.}
 	}
-
