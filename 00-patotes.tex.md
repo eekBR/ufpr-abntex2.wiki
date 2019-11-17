@@ -24,37 +24,25 @@
 *  permite representar o cancelamento de termos em texto ou equacoes: \usepackage{cancel} 		
 
 *  cores extendidas: \usepackage{xcolor} 		
-
 *  gera diagramas a partir de listas: \usepackage{smartdiagram}   
-
 *  Para a figura ficar na posição correta: \usepackage{float} 		    
-
 *  supporte para fontes da Text Companion: \usepackage{textcomp} 		
-
 *  uso de longtable: \usepackage{longtable}		
-
 *  simbolos matematicos: \usepackage{amsmath}	
-
 *  páginas em paisagem: \usepackage{lscape}
-
 *  mescla de colunas em tabelas: \usepackage{multicol}
-
 *  mescla de linhas em tabelas: \usepackage{multirow}
-
 *  criação do indice de quadros: \usepackage{newfloat} 
+*  configura legenda: \usepackage[format=plain]{caption}
+     \renewcommand\caption[1]{%
+             \captionsetup{font=small,	% tamanho da fonte 10pt
+                         format=hang,   % formato do parágrafo
+                         \caption{#1}}
+	    %\captionsetup{width=0.8\textwidth}
 
-*  configura legenda: \usepackage{caption} 		
+## Pacotes de citações BibLaTeX
+***
 
-
-%[format=plain]
-	%\renewcommand\caption[1]{%
-    \captionsetup{font=small}	% tamanho da fonte 10pt
-    %,format=hang
- 	% \caption{#1}}
-	%\captionsetup{width=0.8\textwidth}
-
-% Pacotes de citações BibLaTeX
-% ----------------------------------------------------------
 \usepackage[style=abnt,
 			backref=true,
 			repeatfields=true,
@@ -64,16 +52,21 @@
 			]{biblatex}
 
 \DefineBibliographyStrings{brazil}{%
- backrefpage = {Citado \arabic{citecounter} vez na página},% originally "cited on page"
- backrefpages = {Citado \arabic{citecounter} vezes nas páginas},% originally "cited on pages"
+   backrefpage = {Citado \arabic{citecounter} vez na página},% originally "cited on page"
+   backrefpages = {Citado \arabic{citecounter} vezes nas páginas},% originally "cited on pages"
 }
 
+% Ajusta indentação de Referencias no ToC
 % ----------------------------------------------------------
+\defbibheading{bay}[\bibname]{%
+  \chapter*{#1}%
+  \markboth{#1}{#1}%
+  \addcontentsline{toc}{chapter}
+  {\protect\numberline{}\bibname}
+}
 
-% alterando o aspecto da cor azul
-\definecolor{blue}{RGB}{55,10,249}
+## Quadros 
 
-% ----------------------------------------------------------
 \PrepareListOf{quadro}{%
 \renewcommand{\cftfigpresnum}{Quadro~}}
 
@@ -89,7 +82,7 @@ within= none, % numeracao continua
 
 \newlistentry{quadro}{loq}{0}
 
-
+## Diagramas
 % Customize ‘List of Diagrams’
 \PrepareListOf{quadro}{%
 \renewcommand{\cftquadropresnum}{\normalsize{QUADRO}~}
@@ -98,10 +91,10 @@ within= none, % numeracao continua
 \renewcommand*{\cftquadroaftersnum}{\hfill--\hfill}
 }
 
+### Ajustando memoir
 \makeatletter
-%% we define a helper macro for adjusting lists of new floats to
-%% accept a * behind them for not being shown in the TOC, like
-%% the other list printing commands in memoir
+% we define a helper macro for adjusting lists of new floats to accept a * behind them for not being shown in the TOC, like the other list printing commands in memoir
+
 \newcommand{\AdjustForMemoir}[1]{%
   \csletcs{kept@listof#1}{listof#1}%
   \csdef{listof#1}{%
@@ -134,27 +127,21 @@ within= none, % numeracao continua
 }
 \makeatother
 
-% Ajusta indentação de Referencias no ToC
-% ----------------------------------------------------------
-\defbibheading{bay}[\bibname]{%
-  \chapter*{#1}%
-  \markboth{#1}{#1}%
-  \addcontentsline{toc}{chapter}
-  {\protect\numberline{}\bibname}
-}
-
 \makeatletter
 \pretocmd{\chapter}{\addtocontents{toc}{\protect\addvspace{-5\p@}}}{}{}
 \pretocmd{\section}{\addtocontents{toc}{\protect\addvspace{2\p@}}}{}{}
 \makeatother
 
-% Para retirar os símbolos <> da URL  
+### Para retirar os símbolos <> da URL  
 \DeclareFieldFormat{illustrated}{\addspace #1\isdot}%
 \DeclareFieldFormat{url}{\bibstring{urlform}\addcolon\addspace<\url{#1}>}%
 %\DeclareFieldFormat{url}{\bibstring{urlfrom}\addcolon\addspace<\url{#1}>}%
 \DeclareFieldFormat{url}{\bibstring{urlfrom}\addcolon\addspace \url{#1}}% remove <> em urls de acordo com abnt-6023:2018	
 
-% Ajustar o espaço para a formatação da data
+### Ajustar o espaço para a formatação da data
 \DeclareFieldFormat{urldate}{\bibstring{urlseen}\addcolon\addspace #1}%
 
 \DeclareFieldFormat*{note}{\addspace #1}%
+
+### alterando o aspecto da cor azul
+\definecolor{blue}{RGB}{55,10,249}
