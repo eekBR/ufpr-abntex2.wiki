@@ -119,7 +119,9 @@ Trabalho apresentado como requisito parcial para a obtenção do título de Mest
 Elemento opcional da \cites[4.2.1.2]{NBR14724:2011}. Exemplo:
 
 \vspace{\onelineskip}
-  FERRIGNO, C. R. A. \textbf{Tratamento de neoplasias ósseas apendiculares com reimplantação de enxerto ósseo autólogo autoclavado associado ao plasma rico em plaquetas}: estudo crítico na cirurgia de preservação de membro em cães. 2011. 128 f. Tese (Livre-Docência) - Faculdade de Medicina Veterinária e Zootecnia, Universidade de São Paulo, São Paulo, 2011.
+  FERRIGNO, C. R. A. 
+\textbf{
+    Tratamento de neoplasias ósseas apendiculares com reimplantação de enxerto ósseo autólogo autoclavado associado ao plasma rico em plaquetas}: estudo crítico na cirurgia de preservação de membro em cães. 2011. 128 f. Tese (Livre-Docência) - Faculdade de Medicina Veterinária e Zootecnia, Universidade de São Paulo, São Paulo, 2011.
 
 \begin{table}[htb]
   \center
@@ -183,7 +185,9 @@ Elemento opcional da \cites[4.2.1.2]{NBR14724:2011}. Exemplo:
 }
 
 ### Resumo
-\newcommand{\ResumoTexto}{%\color{blue}
+\newcommand{\ResumoTexto}
+{
+%\color{blue}
 Segundo a \textcite[3.1-3.2]{abntex2modelo}, o resumo deve ressaltar o  objetivo, o método, os resultados e as conclusões do documento. A ordem e a extensão destes itens dependem do tipo de resumo (informativo ou indicativo) e do tratamento que cada item recebe no documento original. O resumo deve ser precedido da referência do documento, com exceção do resumo inserido no próprio documento. (\ldots) As palavras-chave devem figurar logo abaixo do  resumo, antecedidas da expressão Palavras-chave:, separadas entre si por ponto e finalizadas também por ponto.
 }
 
@@ -224,6 +228,7 @@ latex. abntex. text editoration.
 ### Agradecimentos
 
 \newcommand{\AgradecimentosTexto}{%\color{blue}
+
 Os agradecimentos principais são direcionados à Gerald Weber, Miguel Frasson, Leslie H. Watter, Bruno Parente Lima, Flávio de  Vasconcellos Corrêa, Otavio Real Salvador, Renato Machnievscz\footnote{Os nomes dos integrantes do primeiro
 projeto abn\TeX\ foram extraídos de \url{http://codigolivre.org.br/projects/abntex/}} e todos aqueles que contribuíram para que a produção de trabalhos acadêmicos conforme as normas ABNT com \LaTeX\ fosse possível.
 
