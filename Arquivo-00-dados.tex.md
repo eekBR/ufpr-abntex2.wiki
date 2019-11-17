@@ -108,14 +108,16 @@ Universidade Federal do Paraná}
 Trabalho apresentado como requisito parcial para a obtenção do título de Mestre em Ciências pelo Programa de Pós Graduação em Engenharia de Construção Civil do  Setor de Tecnologia  da Universidade Federal do Paraná}
 %do grau de Bacharel em Expressão Gráfica no curso de Expressão Gráfica, Setor de Exatas da Universidade Federal do Paraná}
 
-%----------------------------------------------------------------------------- 
 
+### Curso
 \newcommand{\imprimirCurso}{}
 %Programa de P\'os Gradua\c{c}\~ao em Engenharia da Constru\c{c}\~ao Civil}
 
+### Data de defesa
 \newcommand{\imprimirDataDefesa}{
 09 de Dezembro de 2018}
 
+### CDU
 \newcommand{\imprimircdu}{
 02:141:005.7}
 
